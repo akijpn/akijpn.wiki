@@ -1,9 +1,6 @@
    欢迎大家来到我的频道，很多小伙伴在使用gpt的过程中，第一步就卡住了，无法打开提示代理等各种问题，对于各种机场的公共IP而言，GPT是封杀IP最严格的一个网站，很多机场都无法使用或者用一段时间就被标记成代理，这边本频道推荐一个机场：
-
- 艾可云
-
 【此机场提供IPV6 GPT专用节点,每个设备都会分配独立IP不会公用相当稳定】
-官网是：[https://www.akijpn.net/#/register?code=uFr5aLA0](https://www.akijpn.net/#/register?code=uFr5aLA0)
+【艾可云】官网是：[https://www.akijpn.net/#/register?code=uFr5aLA0](https://www.akijpn.net/#/register?code=uFr5aLA0)
 注册方法：
 ![image](https://github.com/akijpn/akijpn/assets/143317617/981f03c2-9bbc-437f-bbc0-bddd85c65448)
 ![image](https://github.com/akijpn/akijpn/assets/143317617/c5bccc34-3e21-4a51-85e1-60b7b8a6201c)
