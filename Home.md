@@ -14,5 +14,5 @@
 
 安卓客户端下载：[点我查看](https://github.com/akijpn/akijpn/wiki/%E5%AE%89%E5%8D%93%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8B%E8%BD%BD)    
 Windows客户端下载：[点我查看](https://github.com/akijpn/akijpn/wiki/Windows%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8B%E8%BD%BD)  
-Mac客户端下载：
+Mac客户端下载：[点我查看](https://github.com/akijpn/akijpn/wiki/MAC%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8B%E8%BD%BD)  
 苹果/ipad下载：
