@@ -5,12 +5,12 @@
 [https://www.akijpn.net/#/register?code=uFr5aLA0](https://www.akijpn.net/#/register?code=uFr5aLA0)  
 
 2.注册方法：  
-![image](https://github.com/akijpn/akijpn/assets/143317617/981f03c2-9bbc-437f-bbc0-bddd85c65448)
-![image](https://github.com/akijpn/akijpn/assets/143317617/c5bccc34-3e21-4a51-85e1-60b7b8a6201c)
-![image](https://github.com/akijpn/akijpn/assets/143317617/ae17e46b-c850-4d79-8e07-1c0564a58e6b)
-![image](https://github.com/akijpn/akijpn/assets/143317617/7c4f09fb-1e61-4909-8cf5-4f26efb21a58)
-![image](https://github.com/akijpn/akijpn/assets/143317617/ef82d315-6de6-4424-a54b-f0fcf57e0f07)
-付款完毕后回到主页：
-![image](https://github.com/akijpn/akijpn/assets/143317617/71e79eff-49a2-4dc9-a440-bd5f5ba4a52e)
+![image](https://github.com/akijpn/akijpn/assets/143317617/981f03c2-9bbc-437f-bbc0-bddd85c65448)  
+![image](https://github.com/akijpn/akijpn/assets/143317617/c5bccc34-3e21-4a51-85e1-60b7b8a6201c)  
+![image](https://github.com/akijpn/akijpn/assets/143317617/ae17e46b-c850-4d79-8e07-1c0564a58e6b)  
+![image](https://github.com/akijpn/akijpn/assets/143317617/7c4f09fb-1e61-4909-8cf5-4f26efb21a58)  
+![image](https://github.com/akijpn/akijpn/assets/143317617/ef82d315-6de6-4424-a54b-f0fcf57e0f07)  
+![image](https://github.com/akijpn/akijpn/assets/143317617/076eee11-a65e-43c9-b6a0-fb25d894d8b4)  
+
 安卓客户端下载：  
 [点我查看](https://github.com/akijpn/akijpn/wiki/%E5%AE%89%E5%8D%93%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8B%E8%BD%BD)  
