@@ -10,7 +10,7 @@
 艾可云官网是：    
 [https://www.akijpn.net/#/register?code=uFr5aLA0](https://www.akijpn.net/#/register?code=uFr5aLA0)  
   
-2.注册方法【如果确定要使用，注册完毕后请务必购买否则后面的客户端下载会无法使用】：  
+注册方法【如果确定要使用，注册完毕后请务必购买否则后面的客户端下载会无法使用】：  
 ![image](https://github.com/akijpn/akijpn/assets/143317617/981f03c2-9bbc-437f-bbc0-bddd85c65448)  
 ![image](https://github.com/akijpn/akijpn/assets/143317617/c5bccc34-3e21-4a51-85e1-60b7b8a6201c)  
 ![image](https://github.com/akijpn/akijpn/assets/143317617/ae17e46b-c850-4d79-8e07-1c0564a58e6b)  
