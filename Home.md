@@ -12,4 +12,5 @@
 ![image](https://github.com/akijpn/akijpn/assets/143317617/ef82d315-6de6-4424-a54b-f0fcf57e0f07)  
 ![image](https://github.com/akijpn/akijpn/assets/143317617/076eee11-a65e-43c9-b6a0-fb25d894d8b4)  
 
-安卓客户端下载：[点我查看](https://github.com/akijpn/akijpn/wiki/%E5%AE%89%E5%8D%93%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8B%E8%BD%BD)  
+安卓客户端下载：[点我查看](https://github.com/akijpn/akijpn/wiki/%E5%AE%89%E5%8D%93%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8B%E8%BD%BD)    
+Windows客户端下载：点我查看
