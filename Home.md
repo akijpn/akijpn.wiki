@@ -6,3 +6,7 @@
 官网是：[https://www.akijpn.net/#/register?code=uFr5aLA0](https://www.akijpn.net/#/register?code=uFr5aLA0)
 注册方法：
 ![image](https://github.com/akijpn/akijpn/assets/143317617/981f03c2-9bbc-437f-bbc0-bddd85c65448)
+![image](https://github.com/akijpn/akijpn/assets/143317617/c5bccc34-3e21-4a51-85e1-60b7b8a6201c)
+![image](https://github.com/akijpn/akijpn/assets/143317617/ae17e46b-c850-4d79-8e07-1c0564a58e6b)
+![image](https://github.com/akijpn/akijpn/assets/143317617/7c4f09fb-1e61-4909-8cf5-4f26efb21a58)
+![image](https://github.com/akijpn/akijpn/assets/143317617/ef82d315-6de6-4424-a54b-f0fcf57e0f07)
