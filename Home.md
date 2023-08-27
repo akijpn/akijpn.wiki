@@ -10,3 +10,5 @@
 ![image](https://github.com/akijpn/akijpn/assets/143317617/ae17e46b-c850-4d79-8e07-1c0564a58e6b)
 ![image](https://github.com/akijpn/akijpn/assets/143317617/7c4f09fb-1e61-4909-8cf5-4f26efb21a58)
 ![image](https://github.com/akijpn/akijpn/assets/143317617/ef82d315-6de6-4424-a54b-f0fcf57e0f07)
+付款完毕后回到主页：
+![image](https://github.com/akijpn/akijpn/assets/143317617/71e79eff-49a2-4dc9-a440-bd5f5ba4a52e)
